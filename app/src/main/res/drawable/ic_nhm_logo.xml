@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="80dp"
+    android:viewportWidth="100"
+    android:viewportHeight="80">
+    
+    <!-- Red semi-circle background -->
+    <path
+        android:pathData="M50,75C30,75 10,60 10,40C10,20 30,5 50,5C70,5 90,20 90,40C90,60 70,75 50,75Z"
+        android:fillColor="#E63946"/>
+    
+    <!-- Sun rays (top) -->
+    <path
+        android:pathData="M50,8 L50,15"
+        android:strokeColor="#FDB52A"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"/>
+    
+    <!-- Family figures (white) -->
+    <!-- Adult 1 (left) - representing parents -->
+    <path
+        android:pathData="M30,28m-3.5,0a3.5,3.5 0,1 1,7 0a3.5,3.5 0,1 1,-7 0"
+        android:fillColor="#FFFFFF"/>
+    <path
+        android:pathData="M26,33h8c1.5,0 2,0.8 2,2v13h-12v-13c0,-1.2 0.5,-2 2,-2z"
+        android:fillColor="#FFFFFF"/>
+    
+    <!-- Child (center) -->
+    <path
+        android:pathData="M50,33m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"
+        android:fillColor="#FFFFFF"/>
+    <path
+        android:pathData="M46,38h8c1.2,0 1.8,0.6 1.8,1.8v8.2h-11.6v-8.2c0,-1.2 0.6,-1.8 1.8,-1.8z"
+        android:fillColor="#FFFFFF"/>
+    
+    <!-- Adult 2 (right) -->
+    <path
+        android:pathData="M70,28m-3.5,0a3.5,3.5 0,1 1,7 0a3.5,3.5 0,1 1,-7 0"
+        android:fillColor="#FFFFFF"/>
+    <path
+        android:pathData="M66,33h8c1.5,0 2,0.8 2,2v13h-12v-13c0,-1.2 0.5,-2 2,-2z"
+        android:fillColor="#FFFFFF"/>
+    
+    <!-- Base ground line -->
+    <path
+        android:pathData="M15,50 L85,50"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:fillAlpha="0.8"/>
+</vector>

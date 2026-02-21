@@ -1,0 +1,44 @@
+[versions]
+agp = "8.7.3"
+coreKtx = "1.12.0"
+junit = "4.13.2"
+junitVersion = "1.1.5"
+espressoCore = "3.5.1"
+lifecycleRuntimeKtx = "2.7.0"
+activityCompose = "1.9.0"
+kotlin = "2.0.0"
+composeBom = "2024.06.00"
+navigationCompose = "2.7.7"
+materialIcons = "1.6.8"
+room = "2.6.1"
+ksp = "2.0.0-1.0.21"
+kotlinxSerialization = "1.6.3"
+
+[libraries]
+androidx_core_ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+androidx_junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+androidx_espresso_core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+androidx_lifecycle_runtime_ktx = { group = "androidx.lifecycle", name = "lifecycle-runtime-ktx", version.ref = "lifecycleRuntimeKtx" }
+androidx_activity_compose = { group = "androidx.activity", name = "activity-compose", version.ref = "activityCompose" }
+androidx_compose_bom = { group = "androidx.compose", name = "compose-bom", version.ref = "composeBom" }
+androidx_compose_ui = { group = "androidx.compose.ui", name = "ui" }
+androidx_compose_ui_graphics = { group = "androidx.compose.ui", name = "ui-graphics" }
+androidx_compose_ui_tooling = { group = "androidx.compose.ui", name = "ui-tooling" }
+androidx_compose_ui_tooling_preview = { group = "androidx.compose.ui", name = "ui-tooling-preview" }
+androidx_compose_ui_test_manifest = { group = "androidx.compose.ui", name = "ui-test-manifest" }
+androidx_compose_ui_test_junit4 = { group = "androidx.compose.ui", name = "ui-test-junit4" }
+androidx_compose_material3 = { group = "androidx.compose.material3", name = "material3" }
+androidx_navigation_compose = { group = "androidx.navigation", name = "navigation-compose", version.ref = "navigationCompose" }
+androidx_compose_material_icons_extended = { group = "androidx.compose.material", name = "material-icons-extended", version.ref = "materialIcons" }
+androidx_room_runtime = { group = "androidx.room", name = "room-runtime", version.ref = "room" }
+androidx_room_ktx = { group = "androidx.room", name = "room-ktx", version.ref = "room" }
+androidx_room_compiler = { group = "androidx.room", name = "room-compiler", version.ref = "room" }
+kotlinx_serialization_json = { group = "org.jetbrains.kotlinx", name = "kotlinx-serialization-json", version.ref = "kotlinxSerialization" }
+
+[plugins]
+android_application = { id = "com.android.application", version.ref = "agp" }
+kotlin_android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+kotlin_compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
+kotlin_serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }

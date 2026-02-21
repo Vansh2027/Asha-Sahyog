@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ASHA Sahayak Navigation Drawer</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#4f63b5",
+                        "selection-bg": "#e8ecfb",
+                        "background-light": "#f6f6f7",
+                        "background-dark": "#15161d",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: "Public Sans", sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-icon {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<!-- Modal Backdrop / Scrim -->
+<div class="fixed inset-0 z-50 flex bg-slate-900/60 backdrop-blur-sm">
+<!-- Navigation Drawer Container -->
+<div class="relative flex h-full w-[300px] flex-col bg-white dark:bg-slate-900 shadow-2xl animate-in slide-in-from-left duration-300">
+<!-- Header Section -->
+<div class="bg-primary p-6 pt-10 flex flex-col gap-4 shadow-md">
+<div class="flex items-center gap-4">
+<!-- Circular Profile Logo -->
+<div class="size-16 rounded-full bg-white flex items-center justify-center border-4 border-primary/20 overflow-hidden">
+<img alt="e-ASHA Logo" class="size-full object-cover" data-alt="Official e-ASHA Brand Logo" src="{{DATA:IMAGE:IMAGE_7}}"/>
+</div>
+</div>
+<div>
+<h2 class="text-white text-xl font-bold leading-tight">Sunita Sharma</h2>
+<p class="text-white/80 text-sm font-medium">ID: ASH88231</p>
+</div>
+</div>
+<!-- Menu List Section -->
+<nav class="flex-1 px-3 py-6 overflow-y-auto">
+<ul class="flex flex-col gap-2">
+<!-- Dashboard (Selected State) -->
+<li>
+<a class="flex h-12 items-center gap-4 rounded-lg px-4 bg-selection-bg text-primary transition-colors group" href="#">
+<span class="material-symbols-outlined active-icon">dashboard</span>
+<span class="text-base font-semibold truncate">Dashboard</span>
+</a>
+</li>
+<!-- ASHA -->
+<li>
+<a class="flex h-12 items-center gap-4 rounded-lg px-4 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors group" href="#">
+<span class="material-symbols-outlined text-slate-500 group-hover:text-primary transition-colors">groups</span>
+<span class="text-base font-medium truncate">ASHA</span>
+</a>
+</li>
+<!-- VHSC -->
+<li>
+<a class="flex h-12 items-center gap-4 rounded-lg px-4 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors group" href="#">
+<span class="material-symbols-outlined text-slate-500 group-hover:text-primary transition-colors">medical_services</span>
+<span class="text-base font-medium truncate">VHSC</span>
+</a>
+</li>
+<!-- History -->
+<li>
+<a class="flex h-12 items-center gap-4 rounded-lg px-4 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors group" href="#">
+<span class="material-symbols-outlined text-slate-500 group-hover:text-primary transition-colors">history</span>
+<span class="text-base font-medium truncate">History</span>
+</a>
+</li>
+</ul>
+<!-- Divider -->
+<div class="my-4 border-t border-slate-100 dark:border-slate-800"></div>
+<ul class="flex flex-col gap-2">
+<!-- Logout -->
+<li>
+<a class="flex h-12 items-center gap-4 rounded-lg px-4 text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-950/20 transition-colors group" href="#">
+<span class="material-symbols-outlined">logout</span>
+<span class="text-base font-semibold truncate">Logout</span>
+</a>
+</li>
+</ul>
+</nav>
+<!-- Bottom Brand Identifier -->
+<div class="p-6 border-t border-slate-100 dark:border-slate-800">
+<div class="flex items-center gap-2 opacity-40 grayscale">
+<span class="material-symbols-outlined text-primary text-xl">health_and_safety</span>
+<p class="text-xs font-bold tracking-widest uppercase text-slate-900 dark:text-slate-100">ASHA Sahayak</p>
+</div>
+</div>
+<!-- Close button for mobile accessibility -->
+<button class="absolute -right-12 top-4 size-10 bg-white/20 hover:bg-white/30 rounded-full flex items-center justify-center text-white md:hidden">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<!-- Remaining area to close modal on click -->
+<div class="flex-1 cursor-pointer"></div>
+</div>
+<!-- Background Content Mock (just to show how the drawer overlays) -->
+<main class="p-8 max-w-4xl mx-auto">
+<header class="mb-8">
+<h1 class="text-3xl font-bold text-slate-900">Weekly Health Summary</h1>
+<p class="text-slate-500">Track village health metrics and sanitation progress.</p>
+</header>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="h-40 bg-white rounded-xl shadow-sm border border-slate-200 p-6 flex flex-col justify-between">
+<div class="size-10 bg-primary/10 rounded-lg flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">person_add</span>
+</div>
+<div>
+<p class="text-sm font-medium text-slate-500">New Registrations</p>
+<p class="text-2xl font-bold text-slate-900">12</p>
+</div>
+</div>
+<div class="h-40 bg-white rounded-xl shadow-sm border border-slate-200 p-6 flex flex-col justify-between">
+<div class="size-10 bg-emerald-100 rounded-lg flex items-center justify-center text-emerald-600">
+<span class="material-symbols-outlined">verified</span>
+</div>
+<div>
+<p class="text-sm font-medium text-slate-500">VHSC Verified</p>
+<p class="text-2xl font-bold text-slate-900">08</p>
+</div>
+</div>
+</div>
+</main>
+</body></html>

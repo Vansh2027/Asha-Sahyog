@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ASHA Sahayak - Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#4f63b5",
+                        "background-light": "#f6f6f7",
+                        "background-dark": "#15161d",
+                        "soft-blue": "#E8ECFB",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem", // 12dp equivalent
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark min-h-screen flex flex-col">
+<!-- AppBar -->
+<header class="bg-primary px-4 py-4 flex items-center sticky top-0 z-50 shadow-md">
+<button class="text-white hover:bg-white/10 p-2 rounded-full transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<img alt="e-ASHA Logo" class="h-8 w-8 rounded-full ml-2 object-contain bg-white" src="{{DATA:IMAGE:IMAGE_7}}"/><h1 class="text-white text-xl font-bold ml-4 tracking-tight">Profile</h1>
+<div class="ml-auto flex gap-2">
+<button class="text-white hover:bg-white/10 p-2 rounded-full transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined">edit</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 p-4 max-w-2xl mx-auto w-full">
+<!-- Profile Identity Card -->
+<div class="bg-white dark:bg-slate-800 rounded-lg p-6 shadow-sm border border-slate-100 dark:border-slate-700 flex flex-col items-center mb-6">
+<div class="w-24 h-24 rounded-full bg-primary/10 flex items-center justify-center mb-4 border-4 border-soft-blue">
+<span class="material-symbols-outlined text-primary text-5xl">person</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-2xl font-bold text-center">
+                सुनीता शर्मा / Sunita Sharma
+            </h2>
+<p class="text-primary font-bold mt-2 text-lg">
+                ID: AS-99823
+            </p>
+<div class="mt-4 inline-flex items-center px-3 py-1 bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-400 text-sm font-medium rounded-full">
+<span class="w-2 h-2 bg-green-500 rounded-full mr-2"></span>
+                Active Supervisor
+            </div>
+</div>
+<!-- Section Title -->
+<div class="flex items-center gap-2 mb-4 px-1">
+<span class="material-symbols-outlined text-primary text-xl">analytics</span>
+<h3 class="text-slate-800 dark:text-slate-200 text-lg font-bold">Operational Statistics</h3>
+</div>
+<!-- 2-Column Statistics Grid -->
+<div class="grid grid-cols-2 gap-4">
+<!-- Facility Name -->
+<div class="bg-soft-blue dark:bg-primary/20 p-5 rounded-lg flex flex-col justify-between min-h-[120px]">
+<div>
+<span class="material-symbols-outlined text-primary mb-2">home_health</span>
+<p class="text-slate-600 dark:text-slate-300 text-sm font-medium">Facility Name</p>
+</div>
+<p class="text-slate-900 dark:text-slate-100 text-xl font-bold leading-tight">PHC Dhanora</p>
+</div>
+<!-- No. of ASHAs -->
+<div class="bg-soft-blue dark:bg-primary/20 p-5 rounded-lg flex flex-col justify-between min-h-[120px]">
+<div>
+<span class="material-symbols-outlined text-primary mb-2">groups</span>
+<p class="text-slate-600 dark:text-slate-300 text-sm font-medium">No. of ASHAs</p>
+</div>
+<p class="text-slate-900 dark:text-slate-100 text-3xl font-bold">12</p>
+</div>
+<!-- No. of Villages -->
+<div class="bg-soft-blue dark:bg-primary/20 p-5 rounded-lg flex flex-col justify-between min-h-[120px]">
+<div>
+<span class="material-symbols-outlined text-primary mb-2">map</span>
+<p class="text-slate-600 dark:text-slate-300 text-sm font-medium">No. of Villages</p>
+</div>
+<p class="text-slate-900 dark:text-slate-100 text-3xl font-bold">08</p>
+</div>
+<!-- Total Population -->
+<div class="bg-soft-blue dark:bg-primary/20 p-5 rounded-lg flex flex-col justify-between min-h-[120px]">
+<div>
+<span class="material-symbols-outlined text-primary mb-2">public</span>
+<p class="text-slate-600 dark:text-slate-300 text-sm font-medium">Total Population</p>
+</div>
+<p class="text-slate-900 dark:text-slate-100 text-2xl font-bold">14,500</p>
+</div>
+</div>
+<!-- Settings List (Extra simple elements) -->
+<div class="mt-8 bg-white dark:bg-slate-800 rounded-lg overflow-hidden border border-slate-100 dark:border-slate-700 shadow-sm">
+<button class="w-full flex items-center px-4 py-4 hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors border-b border-slate-100 dark:border-slate-700">
+<span class="material-symbols-outlined text-slate-500 mr-3">language</span>
+<span class="flex-1 text-left text-slate-700 dark:text-slate-200">App Language</span>
+<span class="text-slate-400 text-sm">English / हिंदी</span>
+<span class="material-symbols-outlined text-slate-400 ml-2">chevron_right</span>
+</button>
+<button class="w-full flex items-center px-4 py-4 hover:bg-red-50 dark:hover:bg-red-900/10 transition-colors group">
+<span class="material-symbols-outlined text-red-500 mr-3">logout</span>
+<span class="flex-1 text-left text-red-600 dark:text-red-400 font-medium">Logout</span>
+</button>
+</div>
+</main>
+<!-- Bottom Navigation Bar (Reuse structure) -->
+<nav class="bg-white dark:bg-slate-900 border-t border-slate-100 dark:border-slate-800 px-4 pb-4 pt-2 mt-auto">
+<div class="flex justify-between items-center max-w-2xl mx-auto">
+<a class="flex flex-1 flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-medium uppercase tracking-wider">Home</span>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">task_alt</span>
+<span class="text-[10px] font-medium uppercase tracking-wider">Tasks</span>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">bar_chart_4_bars</span>
+<span class="text-[10px] font-medium uppercase tracking-wider">Reports</span>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Profile</span>
+</a>
+</div>
+</nav>
+</body></html>
